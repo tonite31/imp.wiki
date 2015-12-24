@@ -1,2 +1,2 @@
-#imp
-##is a template engine on nodejs.
+## install
+`npm install imp`
